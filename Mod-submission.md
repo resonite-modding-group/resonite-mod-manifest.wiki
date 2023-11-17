@@ -17,7 +17,7 @@ You will need git or a GUI Client for it, check the [git website](https://git-sc
 * Use this URL to clone the repo locally with either git or a GUI Client of your choice
   * With git, in a terminal navigate to the location you'd where you want the cloned directory.
     * `git clone https://github.com/YOUR-USERNAME/YOUR-FORKED-REPOSITORY.git`
-  * If you are using a GUI, client this step may vary:
+  * If you are using a GUI client, this step may vary:
   * In [Github Desktop](https://desktop.github.com/) and [Fork](https://git-fork.com/) as examples, this is under `File > Clone...`<br>
   ![github desktop](https://github.com/resonite-modding-group/resonite-mod-manifest/assets/7883807/7856e5b1-9be6-4663-abec-bb4f4c904fc1)
   ![git-fork](https://github.com/resonite-modding-group/resonite-mod-manifest/assets/7883807/a6b6cf0b-f12e-4707-bb9f-53da360d1558)
@@ -29,7 +29,8 @@ Addition information can be found in the [Github docs on Cloning](https://docs.g
 * Rename the new copy to match your 'author id', this is typically a [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation)
   * If you don't own a domain, you can use your github username here as well
   * This should prefix harmony ids inside of your mod, example: `new Harmony("com.example.ExampleMod")`
-* Inside this folder will be an `author.json`. Note comments provided below aren't valid in json and will need to be excluded
+* Inside this folder will be an `author.json` file. Edit this with your own information.
+Note: comments provided below aren't valid in json and will need to be excluded
 ```json5
 {
 	"author": {
@@ -41,3 +42,36 @@ Addition information can be found in the [Github docs on Cloning](https://docs.g
 ```
 
 ### Creating Mod Entries
+* Inside your author folder there is an `ExampleMod` folder, if you don't have one, you can make a new folder or copy it from `com.example`
+* Rename the `ExampleMod` folder to the name of your mod
+* Inside this folder will be an `info.json` file. Edit this with your own information.
+Note: comments provided below aren't valid in json and will need to be excluded
+```json5
+{
+	"name": "ExampleMod", // The name of your mod
+	"id": "com.example.ExampleMod", // The id of your mod, typically a reverse domain name is used here followed by the name of your mod. This should match the harmony id used by your mod if any
+	"description": "Description of your mod", // A brief description of what your mod does 
+	"category": "Template", // The category your mod falls into, if unsure or it doesn't fit into an existing category, use 'Misc'
+	"sourceLocation": "https://github.com/resonite-modding-group/ExampleMod", // (Optional) Where can your mod source code be found
+	"versions": { // All of your version will be under here
+		"1.0.0": { // Semvar version of your mod, this must match the Version in your mod
+			"releaseUrl": "https://github.com/resonite-modding-group/ExampleMod/releases/tag/1.0.0", // Url for where this specific version can be found
+			"artifacts": [ // All files for your mod
+				{
+					"url": "https://github.com/resonite-modding-group/ExampleMod/releases/download/1.0.0/ExampleMod.dll", // The download link for the Mod.dll
+					"sha256": "0000000000000000000000000000000000000000000000000000000000000000" // sha256 hash of your Mod.dll
+				}
+			]
+		}
+	}
+}
+```
+* Each additional mod will need its own folder
+
+
+### Create a Pull Request
+* Commit your changes and Push to your forked repo
+* On GitHub, go to your forked repository and click on "New pull request."
+* Select the branch with your changes and create the pull request.
+
+Addition information can be found in the [Github docs on Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
