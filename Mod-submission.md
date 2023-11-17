@@ -1,0 +1,1 @@
+# How to make a submission to the manifest
