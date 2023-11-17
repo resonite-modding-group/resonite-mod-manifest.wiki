@@ -4,11 +4,11 @@
 
 You will need git or a GUI Client for it, check the [git website](https://git-scm.com/downloads/guis) for a list
 
-### Fork the Repo
+## Fork the Repo
 * Go to the GitHub repository.
 * Click on the [Fork](https://github.com/resonite-modding-group/resonite-mod-manifest/fork) button in the top right corner.
 
-### Clone Your Fork
+## Clone Your Fork
 * Open your forked repository on GitHub.
 * Click on the "Code" button and copy the repository URL.
 
@@ -24,7 +24,7 @@ You will need git or a GUI Client for it, check the [git website](https://git-sc
 
 Addition information can be found in the [Github docs on Cloning](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
-### Creating your Author Folder
+## Creating your Author Folder
 * Duplicate the 'com.example' Folder
 * Rename the new copy to match your 'author id', this is typically a [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation)
   * If you don't own a domain, you can use your github username here as well
@@ -41,7 +41,7 @@ Note: comments provided below aren't valid in json and will need to be excluded
 }
 ```
 
-### Creating Mod Entries
+## Creating Mod Entries
 * Inside your author folder there is an `ExampleMod` folder, if you don't have one, you can make a new folder or copy it from `com.example`
 * Rename the `ExampleMod` folder to the name of your mod
 * Inside this folder will be an `info.json` file. Edit this with your own information.
@@ -69,7 +69,7 @@ Note: comments provided below aren't valid in json and will need to be excluded
 * Each additional mod will need its own folder
 
 
-### Create a Pull Request
+## Create a Pull Request
 * Commit your changes and Push to your forked repo
 * On GitHub, go to your forked repository and click on "New pull request."
 * Select the branch with your changes and create the pull request.
