@@ -10,13 +10,13 @@ You will need git or a GUI Client for it, check the [git website](https://git-sc
 
 ## Clone Your Fork
 * Open your forked repository on GitHub.
-* Click on the "Code" button and copy the repository URL.
+* Click on the Green "Code" / "<>" button and copy the repository URL.
 
 ![Image of the Clone code window in github](https://github.com/resonite-modding-group/resonite-mod-manifest/assets/7883807/dd60188e-92b6-42a6-be85-16905848ad78)
 
 * Use this URL to clone the repo locally with either git or a GUI Client of your choice
   * With git, in a terminal navigate to the location you'd where you want the cloned directory.
-    * `git clone https://github.com/YOUR-USERNAME/YOUR-FORKED-REPOSITORY.git`
+    * `git clone https://github.com/YOUR-USERNAME/resonite-mod-manifest.git`
   * If you are using a GUI client, this step may vary:
   * In [Github Desktop](https://desktop.github.com/) and [Fork](https://git-fork.com/) as examples, this is under `File > Clone...`<br>
   ![github desktop](https://github.com/resonite-modding-group/resonite-mod-manifest/assets/7883807/7856e5b1-9be6-4663-abec-bb4f4c904fc1)
@@ -30,6 +30,8 @@ Addition information can be found in the [Github docs on Cloning](https://docs.g
   * If you don't own a domain, you can use your github username here as well
   * This should prefix harmony ids inside of your mod, example: `new Harmony("com.example.ExampleMod")`
 * Inside this folder will be an `author.json` file. Edit this with your own information.
+* This will only need to be done once, even if you have multiple mods
+
 Note: comments provided below aren't valid in json and will need to be excluded
 ```json5
 {
@@ -45,6 +47,7 @@ Note: comments provided below aren't valid in json and will need to be excluded
 * Inside your author folder there is an `ExampleMod` folder, if you don't have one, you can make a new folder or copy it from `com.example`
 * Rename the `ExampleMod` folder to the name of your mod
 * Inside this folder will be an `info.json` file. Edit this with your own information.
+* Each additional mod will need its own folder and `info.json` file
 Note: comments provided below aren't valid in json and will need to be excluded
 ```json5
 {
@@ -66,12 +69,11 @@ Note: comments provided below aren't valid in json and will need to be excluded
 	}
 }
 ```
-* Each additional mod will need its own folder
-
+For more information on the categories available, see [Categories.md]
 
 ## Create a Pull Request
 * Commit your changes and Push to your forked repo
-* On GitHub, go to your forked repository and click on "New pull request."
-* Select the branch with your changes and create the pull request.
+* On GitHub, go to your forked repository and click on "Contribute" and then "Open Pull Request"	
+* Select the branch with your changes if it isn't already selected and create the pull request.
 
 Addition information can be found in the [Github docs on Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
