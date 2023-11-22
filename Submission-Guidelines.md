@@ -1,0 +1,55 @@
+# Mod Submission Guidelines
+
+These guidelines define what is expected when submitting new mods to the manifest.
+
+## General Requirements
+
+### Submissions
+New submissions **must** be submitted as a pull request to the [mod-manifest](https://github.com/resonite-modding-group/resonite-mod-manifest)
+
+### Schema Correctness
+Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry. 
+
+Mod entries **must** have correct Sha256 hashes for each artifact.
+
+### Versioning
+
+Mod `versions` **should** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
+
+Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod.
+
+### Libraries
+Mods **must not** repackage third-party libraries into their mod dll. Instead they **should** be added as an external dependency in the manifest or as an additional artifact in the mod entry.
+
+## Privacy and Security
+
+### Obfuscation
+Mods **must not** be obfuscated. Mods are audited by inspecting their binaries. 
+
+### Transparancy
+Mods **should** be clear about what they do. Accurate descriptions, screenshots and documentation are encouraged.
+
+Mods **should** be open-source. While not required, it is encouraged to allow for easier auditing. Additionally allows others to contribute or report issues with your mod.
+
+### Remote Code and External Assets
+Mods **must not** download or execute any code from a remote source.
+Mods **must not** download assets from any non-resonite source.
+
+Mods **may** use assets provided by [resonite.com](https://resonite.com/) and assets in the form of `resdb:///` urls.
+
+### Resonite Policies and Guidelines
+Mods **must** follow the [Resonite Policies and Guidelines](https://resonite.com/policies/). Some significant points from this:
+* Do not bypass protections and security, including but not limited to permissions, avatar protections, moderation actions, and bans
+* Do not enable asset theft/ripping
+* Do not enable harassment
+* Do not track users without their explicit consent
+
+This is not an exhaustive list, please read the full policies and guidelines.
+
+## Recommended Practices
+
+### Performance
+Mods **should** avoid negatively impacting performance where possible. While not a primary concern, if we notice any potential performance issues or unnecessarily inefficient code, we may ask you to improve it.
+
+### Release builds
+Mods **should** be built in release mode. This can be done by using the Release configuration in Visual Studio or passing `-c Release` to `dotnet build`
