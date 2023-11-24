@@ -14,7 +14,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 ### Versioning
 
-* Mod `versions` **should** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
+* Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
 
 * Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod.
 
