@@ -12,6 +12,10 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 * Mod entries **must** have correct Sha256 hashes for each artifact.
 
+### Author and Mod ids
+* Ids **should** follow [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example` for an author and `com.example.ExampleModName` for a mod
+  * If you don't own a domain, you can use your github username here as well: `ExampleUser` and `ExampleUser.ExampleModName`
+
 ### Versioning
 
 * Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
