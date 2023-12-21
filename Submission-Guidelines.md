@@ -15,6 +15,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 ### Author and Mod ids
 * Ids **should** follow [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example` for an author and `com.example.ExampleModName` for a mod
   * If you don't own a domain, you can use your github username here as well: `ExampleUser` and `ExampleUser.ExampleModName`
+* Mod ids and harmony ids **should** match if the mod is using harmony
 
 ### Versioning
 
