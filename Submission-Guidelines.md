@@ -10,7 +10,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 ### Schema Correctness
 * Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry. 
 
-* Mod entries **must** have correct Sha256 hashes for each artifact.
+* Mod entries **must** have correct `sha256` hashes for each artifact.
 
 ### Author and Mod ids
 * Ids **should** follow [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example` for an author and `com.example.ExampleModName` for a mod
@@ -18,7 +18,6 @@ These guidelines define what is expected when submitting new mods to the manifes
 * Mod ids and harmony ids **should** match if the mod is using harmony
 
 ### Versioning
-
 * Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
 
 * Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod.
