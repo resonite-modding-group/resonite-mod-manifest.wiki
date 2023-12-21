@@ -38,8 +38,8 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 ```json5
 {
 	"author": {
-		"AuthorName": { //Replace 'AuthorName' with your display name
-			"url": "https://github.com/resonite-modding-group", //Replace with a link to your github or author page
+		"ExampleAuthor": { //Replace 'ExampleAuthor' with your display name
+			"url": "https://github.com/resonite-modding-group" //Replace with a link to your github or author page
 		}
 	}
 }
