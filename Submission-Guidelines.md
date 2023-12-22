@@ -58,3 +58,6 @@ This is not an exhaustive list, please read the full policies and guidelines.
 
 ### Release builds
 * Mods **should** be built in release mode. This can be done by using the Release configuration in Visual Studio or passing `-c Release` to `dotnet build`
+
+### Logging
+* Mods **should** use the modloader provided logging methods (`ResoniteMod.Msg()`, `ResoniteMod.Debug()`, `ResoniteMod.Error()`) instead of using `Unilog`.
