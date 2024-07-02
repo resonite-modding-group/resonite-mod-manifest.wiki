@@ -10,7 +10,7 @@ This is a list of categories that can be used when submitting a mod to the manif
 | Context Menu         | Additions or modification to the context menu |
 | Controls             | Adjustments to how a player can control the game including keybinds and gestures |
 | Dashboard            | Tweaks made to the dash |
-| Hardware Integration | Adding additional support for otherwise unsupported hardware or hardware features |
+| Hardware Integration | Adding additional support for otherwise unsupported hardware or hardware features and tweaks to existing support |
 | Inspectors           | Tweaks directly affecting the inspector itself |
 | Libraries            | No standalone behavior. Intended to be utilized by other mods. |
 | Memes                | Joke mod with little to no useful functionality |
