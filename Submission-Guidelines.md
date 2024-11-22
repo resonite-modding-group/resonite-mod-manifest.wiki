@@ -17,12 +17,14 @@ These guidelines define what is expected when submitting new mods to the manifes
 ### Author and Mod ids
 * Ids **should** follow [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example` for an author and `com.example.ExampleModName` for a mod
   * If you don't own a domain, you can use your github username here as well: `ExampleUser` and `ExampleUser.ExampleModName`
-* Mod ids and harmony ids **should** match if the mod is using harmony
+* Mod ids and harmony ids **must** match if the mod is using harmony.
+  * Using harmony isn't a requirement, if you don't use harmony, specifying a harmony id in the mod is not required.
 
 ### Versioning
 * Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
 
-* Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod.
+* Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod exactly.
+  * Some build configurations may generate 4-part versions despite being provided 3, similar to `[assembly: AssemblyVersion("1.1.1.0")]`. These are acceptable when equivalent to the 3-part version.
 
 ### Libraries
 * Mods **must not** repackage third-party libraries into their mod dll. Instead they **should** be added as an external dependency in the manifest or as an additional artifact in the mod entry.
