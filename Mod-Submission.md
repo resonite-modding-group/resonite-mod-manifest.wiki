@@ -27,19 +27,22 @@ git clone https://github.com/YOUR-USERNAME/resonite-mod-manifest.git
 Addition information can be found in the [Github docs on Cloning](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
 ## Creating your Author Folder
-* Duplicate the 'com.example' Folder
-* Rename the new copy to match your 'author id', this is typically a [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example`
+* Duplicate the 'com.example' folder or make a new folder matching the structure.
+* Name the new folder to match your 'author id', this is typically a [reverse domain name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example`
   * If you don't own a domain, you can use your github username here as well
   * This should prefix harmony ids inside of your mod, example: `new Harmony("com.example.ExampleMod")`
-* Inside this folder will be an `author.json` file. Edit this with your own information.
+* Inside this folder will be an `author.json` file if you duplicated from 'com.example' otherwise copy the contents from it. Edit this with your own information.
 * This will only need to be done once, even if you have multiple mods
 
 Note: comments provided below aren't valid in json and will need to be excluded.
 ```json5
 {
 	"author": {
-		"ExampleAuthor": { //Replace 'ExampleAuthor' with your display name
-			"url": "https://github.com/resonite-modding-group" //Replace with a link to your github or author page
+		"ExampleAuthor": { // Replace 'ExampleAuthor' with your display name
+			"url": "https://github.com/resonite-modding-group", // Replace with a link to your github or author page
+			"icon": "https://github.com/resonite-modding-group.png", // (Optional) Image icon, github provides a dynamic url to your icon by just adding '.png' to the end
+			"support": "", // (Optional) Link for where users can support your work, such as ko-fi/patreon
+			"website": "" // (Optional) Link to a personal website
 		}
 	}
 }
@@ -60,16 +63,19 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 	"category": "Template", // The category your mod falls into, if unsure or it doesn't fit into an existing category, use 'Misc'
 	"sourceLocation": "https://github.com/resonite-modding-group/ExampleMod", // (Optional) Where can your mod source code be found
 	"versions": { // All of your version will be under here
-		"1.0.0": { // Semvar version of your mod, this must match the Version in your mod
+		"1.0.0": { // Semver version of your mod, this must match the Version in your mod
 			"releaseUrl": "https://github.com/resonite-modding-group/ExampleMod/releases/tag/1.0.0", // Url for where this specific version can be found
 			"artifacts": [ // All files for your mod
 				{
-					"url": "https://github.com/resonite-modding-group/ExampleMod/releases/download/1.0.0/ExampleMod.dll", // The download link for the Mod.dll
-					"sha256": "0000000000000000000000000000000000000000000000000000000000000000" // sha256 hash of your Mod.dll
+					"url": "https://github.com/resonite-modding-group/ExampleMod/releases/download/1.0.0/ExampleMod.dll", // The download link for this file.
+					"filename": "ExampleMod.dll", // (Optional) Override for what to call this file, otherwise based off of the url.
+					"installLocation": "/", // (Optional) Where to put this file, based on the Resonite Install directory, should be assumed "/rml_mods" when not provided
+					"sha256": "0000000000000000000000000000000000000000000000000000000000000000" // sha256 hash of this file.
 				}
 			]
 		}
-	}
+	},
+	"website": "https://example.com/" // (Optional) Website for this specific mod, if different than the repo
 }
 ```
 For more information on the categories available, see [[Categories|Categories]]
