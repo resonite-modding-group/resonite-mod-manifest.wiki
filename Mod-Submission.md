@@ -83,9 +83,9 @@ For more information on the categories available, see [[Categories|Categories]]
 ## Tagging
 In addition to the details already filled out, tags can optionally be added to assist with searching for your mod. These should be alternative terms that describe part of the mod but don't already exist within the name or description.
 
-As an example, say you have a mod that changes full body tracking in some manner but in the name and description you shorten it to 'FBT', adding tags can help users find your mod when using other words to describe it. 
+For example, if you have a mod that changes full body tracking in some manner but refer to it as 'FBT' in the name and description, adding tags can help users find it when searching with different terms.
 
-Do keep the count of tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2 to 5 will likely be plenty. Adding tags is not required.
+Do keep the count of tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2 to 5 should be sufficient although adding tags is not required.
 ```json5
 {
 	"name": "ExampleFBTMod",
