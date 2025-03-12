@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-You will need git or a GUI Client for it, check the [git website](https://git-scm.com/downloads/guis) for a list
+You will need git or a GUI Client, check the [git website](https://git-scm.com/downloads/guis) for a list. Can also be done directly on github.
 
 ## Fork the Repo
 * Go to the GitHub repository.
@@ -10,11 +10,11 @@ You will need git or a GUI Client for it, check the [git website](https://git-sc
 
 ## Clone Your Fork
 * Open your forked repository on GitHub.
-* Click on the Green "Code" / "<>" button and copy the repository URL.
+* Click on the Green "<> Code" button and copy the repository URL.
 
 ![Image of the Clone code window in github](https://github.com/resonite-modding-group/resonite-mod-manifest/assets/7883807/dd60188e-92b6-42a6-be85-16905848ad78)
 
-* Use this URL to clone the repo locally with either git or a GUI Client of your choice
+* Use this URL to clone the repo locally with either git or a GUI client of your choice
   * With git, in a terminal navigate to the location you'd where you want the cloned directory.
 ```bash
 git clone https://github.com/YOUR-USERNAME/resonite-mod-manifest.git
@@ -79,6 +79,36 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 }
 ```
 For more information on the categories available, see [[Categories|Categories]]
+
+## Tagging
+In addition to the details already filled out, tags can be added to assist with searching for your mod. These should be alternative terms that describe part of the mod but don't already exist within the name or description.
+
+As an example, say you have a mod that changes full body tracking in some manner but in the name and description you shorten it to FBT, adding tags can help users find your mod when using other words to describe it. 
+
+Do keep the count of additional tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2 to 5 will likely be plenty.
+```json5
+{
+	"name": "ExampleFBTMod",
+	"id": "com.example.ExampleFBTMod",
+	"description": "A mod that does something with FBT",
+	"tags": [
+        "full",
+        "body",
+        "tracking",
+        "calibration"
+    ],
+...
+```
+
+## Platforms
+If your mod targets a specific platform such as only working on a headless or only being needed on wine/proton then add them within the "platforms" property. If the mod likely works on any platform this can be omitted, this can be adjusted later if it changes.
+```json5
+...
+"platforms": [
+    "headless"
+],
+...
+```
 
 ## Create a Pull Request
 * Commit your changes and Push to your forked repo
