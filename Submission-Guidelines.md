@@ -34,7 +34,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 ### Obfuscation
 * Mods **must not** be obfuscated. Mods are audited by inspecting their binaries. 
 
-### Transparancy
+### Transparency
 * Mods **should** be clear about what they do. Accurate descriptions, screenshots and documentation are encouraged.
 
 * Mods **should** be open-source. While not required, it is encouraged to allow for easier auditing. Additionally allows others to contribute or report issues with your mod.
