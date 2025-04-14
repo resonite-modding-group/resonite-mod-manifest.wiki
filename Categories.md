@@ -9,12 +9,12 @@ This is a list of categories that can be used when submitting a mod to the manif
 | Bug Workaround       | Any fix that directly addresses a bug |
 | Context Menu         | Additions or modification to the context menu |
 | Controls             | Adjustments to how a player can control the game including keybinds and gestures |
-| Dashboard            | Tweaks made to the dash |
+| Dashboard            | Tweaks made to the dash, including to specific tabs such as Inventory, Contacts, Session |
 | Hardware Integration | Adding additional support for otherwise unsupported hardware or hardware features and tweaks to existing support |
 | Inspectors           | Tweaks directly affecting the inspector itself |
-| Libraries            | No standalone behavior. Intended to be utilized by other mods. |
+| Libraries            | No standalone behavior. Intended to be utilized by other mods |
 | Memes                | Joke mod with little to no useful functionality |
-| Misc                 | Anything that doesn't fit into another category or you are otherwise unsure |
+| Misc                 | Anything that doesn't fit into another category or if you are otherwise unsure. May be re-categorized later |
 | Optimization         | Doing less for similar results or increasing performance |
 | Plugins              | Not mods, instead they require `-LoadAssembly` to work and normally break multiplayer compatibility |
 | Protoflux            | Tweaks made to Protoflux |
