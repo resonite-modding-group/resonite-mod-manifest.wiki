@@ -6,8 +6,13 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 ### Submissions
 * New submissions **must** be submitted as a pull request to the [mod-manifest](https://github.com/resonite-modding-group/resonite-mod-manifest)
-* Submit just the latest version of a mod, including every past version isn't necessary and will take longer to review.
-  - If you release several versions in-between updates made to the manifest, especially if they are just quick fixes over a short period of time, just add the latest one.
+* Submit only the latest version of a mod, including every past version isn't necessary and will take longer to review.
+  - The reviewer may remove additional versions being added that aren't the latest version.
+* Submissions preferably are one mod per PR
+  - Faster feedback and review
+  - Issues with one mod won't hold up others from being approved and added
+  - Simpler and smaller task for the reviewer
+  - Updates to information such as the description, category, author info and similar are fine to be grouped together
 
 ### Schema Correctness
 * Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry. 
