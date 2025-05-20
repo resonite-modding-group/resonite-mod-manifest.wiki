@@ -70,7 +70,7 @@ This is not an exhaustive list, please read the full policies and guidelines.
   * Release builds are smaller in size and allow the compiler to apply more optimizations to your code allowing them to run faster
 
 ### Logging
-* Mods **should** use the modloader provided logging methods (`ResoniteMod.Msg()`, `ResoniteMod.Debug()`, `ResoniteMod.Error()`) instead of using `Unilog`.
+* Mods **should** use the modloader provided logging methods (`ResoniteMod.Msg()`, `ResoniteMod.Warn()`, `ResoniteMod.Debug()`, `ResoniteMod.Error()`) instead of using `Unilog`.
   * Using provided logging methods will include the name of the mod `[INFO] [ResoniteModLoader/ResoniteTestMod] Example Log` so it isn't necessary to include it in your log messages.
 
 ### Mod metadata
