@@ -72,6 +72,8 @@ This is not an exhaustive list, please read the full policies and guidelines.
 ### Logging
 * Mods **should** use the modloader provided logging methods (`ResoniteMod.Msg()`, `ResoniteMod.Warn()`, `ResoniteMod.Debug()`, `ResoniteMod.Error()`) instead of using `Unilog`.
   * Using provided logging methods will include the name of the mod `[INFO] [ResoniteModLoader/ResoniteTestMod] Example Log` so it isn't necessary to include it in your log messages.
+* Useful log messages and reasonable log level usage
+  * Clean up temporary logging, especially on code that runs frequently to avoid bloat in end user logs.
 
 ### Mod metadata
 * Mods should define their Name/Author/Version directly as strings or by constant values [[See Example Mod]](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L8) instead of referencing their assembly or attributes with reflection.
