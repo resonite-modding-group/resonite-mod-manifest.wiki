@@ -67,6 +67,14 @@ This is not an exhaustive list, please read the full policies and guidelines.
 
 ### Release builds
 * Mods **should** be built in release mode. This can be done by using the Release configuration in Visual Studio or passing `-c Release` to `dotnet build`
+  * Release builds are smaller in size and allow the compiler to apply more optimizations to your code allowing them to run faster
 
 ### Logging
 * Mods **should** use the modloader provided logging methods (`ResoniteMod.Msg()`, `ResoniteMod.Debug()`, `ResoniteMod.Error()`) instead of using `Unilog`.
+  * Using provided logging methods will include the name of the mod `[INFO] [ResoniteModLoader/ResoniteTestMod] Example Log` so it isn't necessary to include it in your log messages.
+
+### Mod metadata
+* Mods should define their Name/Author/Version directly as strings or by constant values [[See Example Mod]](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L8) instead of referencing their assembly or attributes with reflection.
+  * Helps ensure builds using different IDE/compiler versions stay consistent with varied build configurations
+  * Easier to verify output directly with more readable code
+  * Assembly attributes can be set by constants defined in code without using reflection
