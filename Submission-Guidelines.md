@@ -51,6 +51,9 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 * Mods **may** use assets provided by [resonite.com](https://resonite.com/) and assets in the form of `resdb:///` urls.
 
+* Mods **may** provide settings that enable usage of external assets.
+  * An example of this would be a setting for an image uri. The default value still **must** follow the above (or default to being blank) but allows the user to set their own images.
+
 ### Resonite Policies and Guidelines
 Mods **must** follow the [Resonite Policies and Guidelines](https://resonite.com/policies/). Some significant points from this:
 * Do not bypass protections and security, including but not limited to permissions, avatar protections, moderation actions, and bans
