@@ -1,5 +1,6 @@
-Welcome to the Resonite Mod Manifest wiki!
+# Welcome to the Resonite Mod Manifest wiki
 
-If you'd like to have your mod listed, follow [[Mod-Submission|Mod-Submission]]
+- **[[Mod-Submission|Mod-Submission]]** – Getting your mod listed on the manifest
+- **[[Submission-Guidelines|Submission-Guidelines]]** – Expectations and requirements when submitting mods 
 
-To see what is expected when submitting new mods [[Submission-Guidelines|Submission-Guidelines]]
+If you haven't yet created a mod, check out the [ResoniteModLoader wiki](https://github.com/resonite-modding-group/ResoniteModLoader/wiki) to get started.
