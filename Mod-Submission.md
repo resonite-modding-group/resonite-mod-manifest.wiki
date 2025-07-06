@@ -78,6 +78,14 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 	"website": "https://example.com/" // (Optional) Website for this specific mod, if different than the repo
 }
 ```
+The id used should follow [reverse domain name notation](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example.ExampleModName` for a mod that is named `ExampleModName` and the author's id being `com.example`. If you don't own a domain, you can use your github username here as well for `ExampleAuthor.ExampleModName` as a result.
+
+If harmony is used, this same id should be set for it with something along `Harmony harmony = new Harmony("com.example.ExampleModName")`
+
+The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs).
+
+The `sha256` hash can be generated in a number of ways, using tools directly on your computer like powershell, using [Resolute's](https://github.com/Gawdl3y/Resolute) built in hash tool (Enable mod authoring tools under advanced settings.), uploading to an online tool or more recently, just uploading the file in a release on github will [generate one automatically](https://github.blog/changelog/2025-06-03-releases-now-expose-digests-for-release-assets/)
+
 For more information on the categories available, see [[Categories|Categories]]
 
 ## Tagging
