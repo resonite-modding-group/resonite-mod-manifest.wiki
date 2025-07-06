@@ -82,7 +82,10 @@ The id used should follow [reverse domain name notation](https://en.wikipedia.or
 
 If harmony is used, this same id should be set for it with something along `Harmony harmony = new Harmony("com.example.ExampleModName")`, see [ExampleMod harmony id](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L15)
 
-The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs).
+The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs). If the assembly data is set correctly, you should also be able to see the version on the file details window. (Right click > Properties > Details)
+
+![d24778740f](https://github.com/user-attachments/assets/20a75d09-7524-4a18-998c-3ba06d92588a)
+
 
 The `sha256` hash can be generated in a number of ways, using tools directly on your computer like powershell, using [Resolute's](https://github.com/Gawdl3y/Resolute) built in hash tool (Enable mod authoring tools under advanced settings.), uploading to an online tool or more recently, just uploading the file in a release on github will [generate one automatically](https://github.blog/changelog/2025-06-03-releases-now-expose-digests-for-release-assets/)
 
