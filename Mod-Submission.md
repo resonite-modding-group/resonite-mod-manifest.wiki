@@ -80,7 +80,7 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 ```
 The id used should follow [reverse domain name notation](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example.ExampleModName` for a mod that is named `ExampleModName` and the author's id being `com.example`. If you don't own a domain, you can use your github username here as well for `ExampleAuthor.ExampleModName` as a result.
 
-If harmony is used, this same id should be set for it with something along `Harmony harmony = new Harmony("com.example.ExampleModName")`
+If harmony is used, this same id should be set for it with something along `Harmony harmony = new Harmony("com.example.ExampleModName")`, see [ExampleMod harmony id](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L15)
 
 The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs).
 
