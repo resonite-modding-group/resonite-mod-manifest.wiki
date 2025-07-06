@@ -29,6 +29,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 * Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
 * Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod exactly.
   - Some build configurations may generate 4-part versions despite being provided 3, similar to `[assembly: AssemblyVersion("1.1.1.0")]`. These are acceptable when equivalent to the 3-part version with 3-part versions preferred.
+  - See [ExampleMod > AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs) for how AssemblyVersion's are commonly set as well as the main class of [ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) for the ResoniteMod.Version. In this case both are set by a `VERSION_CONSTANT`.
 
 ### Libraries
 * Mods **must not** repackage third-party libraries into their mod dll. Instead they **should** be added as an external dependency in the manifest or as an additional artifact in the mod entry.
