@@ -60,7 +60,7 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 	"name": "ExampleMod", // The name of your mod
 	"id": "com.example.ExampleMod", // The id of your mod, typically a reverse domain name is used here followed by the name of your mod. This should match the harmony id used by your mod if any
 	"description": "Description of your mod", // A brief description of what your mod does 
-	"category": "Template", // The category your mod falls into, if unsure or it doesn't fit into an existing category, use 'Misc'
+	"category": "Misc", // The category your mod falls into, if unsure or it doesn't fit into an existing category, use 'Misc'
 	"sourceLocation": "https://github.com/resonite-modding-group/ExampleMod", // (Optional) Where can your mod source code be found
 	"versions": { // All of your version will be under here
 		"1.0.0": { // Semver version of your mod, this must match the Version in your mod
@@ -80,6 +80,8 @@ Note: comments provided below aren't valid in json and will need to be excluded.
 ```
 The id used should follow [reverse domain name notation](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) such as `com.example.ExampleModName` for a mod that is named `ExampleModName` and under your author folder. If harmony is used in the mod, this same id should be set for it as described in the author folder section.
 
+Categories available are described on [[Categories|Categories]].
+
 The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs). If the assembly data is set correctly, you should also be able to see the version on the file details window. (Right click > Properties > Details)
 
 ![d24778740f](https://github.com/user-attachments/assets/20a75d09-7524-4a18-998c-3ba06d92588a)
@@ -95,8 +97,6 @@ The `sha256` hash can be generated in a number of ways:
 Get-FileHash C:\Path\To\Your\Mod.dll
 ```
 - Uploading to an online tool such as https://emn178.github.io/online-tools/sha256_checksum.html
-
-For more information on the categories available, see [[Categories|Categories]]
 
 ## Tagging
 In addition to the details already filled out, tags can optionally be added to assist with searching for your mod. These should be alternative terms that describe part of the mod but don't already exist within the name or description.
