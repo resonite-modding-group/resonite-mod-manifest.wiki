@@ -85,7 +85,16 @@ The version set here must be the same as within the mod file for the your `Reson
 ![d24778740f](https://github.com/user-attachments/assets/20a75d09-7524-4a18-998c-3ba06d92588a)
 
 
-The `sha256` hash can be generated in a number of ways, using tools directly on your computer like powershell, using [Resolute's](https://github.com/Gawdl3y/Resolute) built in hash tool (Enable mod authoring tools under advanced settings.), uploading to an online tool or more recently, just uploading the file in a release on github will [generate one automatically](https://github.blog/changelog/2025-06-03-releases-now-expose-digests-for-release-assets/)
+The `sha256` hash can be generated in a number of ways:
+- [Github's](https://github.blog/changelog/2025-06-03-releases-now-expose-digests-for-release-assets/) auto generated hash when you add a file to a release (Make sure to remove the leading `sha256:` when copying)<br>
+<img width="966" height="196" alt="image" src="https://github.com/user-attachments/assets/49818e72-2053-4468-9836-dcdb3166b2e0" /><br>
+- [Resolute's](https://github.com/Gawdl3y/Resolute) built in hash tool (Enable mod authoring tools under advanced settings.)<br>
+<img width="385" height="164" alt="8484fb4a17" src="https://github.com/user-attachments/assets/0bf013fd-d182-457a-975c-495125d28b95" /><br>
+- Using tools directly on your computer such as powershell. 
+```ps1
+Get-FileHash C:\Path\To\Your\Mod.dll
+```
+- Uploading to an online tool such as https://emn178.github.io/online-tools/sha256_checksum.html
 
 For more information on the categories available, see [[Categories|Categories]]
 
