@@ -79,3 +79,4 @@ This is not an exhaustive list, please read the full policies and guidelines.
   - Helps ensure builds using different IDE/compiler versions/workflows stay consistent with varied build configurations
   - Easier to verify output directly with more readable code
   - Assembly attributes can be set by constants defined in code without using reflection
+  - Resolved at compile time instead of at runtime
