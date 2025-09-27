@@ -92,6 +92,10 @@ The `sha256` hash can be generated in a number of ways:
 <img width="966" height="196" alt="image" src="https://github.com/user-attachments/assets/49818e72-2053-4468-9836-dcdb3166b2e0" /><br>
 - [Resolute's](https://github.com/Gawdl3y/Resolute) built in hash tool (Enable mod authoring tools under advanced settings.)<br>
 <img width="385" height="164" alt="8484fb4a17" src="https://github.com/user-attachments/assets/0bf013fd-d182-457a-975c-495125d28b95" /><br>
+- Running Resonite with your mod loaded, RML will add the sha hash into your logs
+```
+[INFO] [ResoniteModLoader] Loaded mod [ExampleMod/1.0.0] (ExampleMod.dll) by ExampleAuthor with Sha256: FFAFB1C38BDE32229BDB7AC088644242CE481615126CA11786A4F4CB11B4DEF4
+```
 - Using tools directly on your computer such as powershell. 
 ```ps1
 Get-FileHash C:\Path\To\Your\Mod.dll
