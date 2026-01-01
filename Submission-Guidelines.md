@@ -41,7 +41,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 ### Transparency
 * Mods **should** be clear about what they do. Accurate descriptions, screenshots and documentation are encouraged.
-* Mods **should** be open-source. While not required, it is encouraged to allow for easier auditing. Additionally allows others to contribute or report issues with your mod.
+* Mods **should** be open-source/source-available. While not required, it is encouraged to allow for easier auditing. Additionally, allows others to contribute or report issues with your mod.
 
 ### Remote Code and External Assets
 * Mods **must not** download or execute any code from a remote source.
