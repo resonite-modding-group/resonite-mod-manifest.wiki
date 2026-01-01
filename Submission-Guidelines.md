@@ -15,8 +15,8 @@ These guidelines define what is expected when submitting new mods to the manifes
   - Updates to information such as the description, category, author info and similar are fine to be grouped together
 
 ### Schema Correctness
-* Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry. 
-
+* Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry.
+  - Automated checks ensure valid json and that the schema is met.
 * Mod entries **must** have correct `sha256` hashes for each artifact.
 
 ### Author and Mod ids
