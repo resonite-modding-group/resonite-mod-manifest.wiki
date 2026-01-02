@@ -8,7 +8,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 * New submissions **must** be submitted as a pull request to the [mod-manifest](https://github.com/resonite-modding-group/resonite-mod-manifest)
 * Submit only the latest version of a mod, including every past version isn't necessary and will take longer to review.
   - The reviewer may remove additional versions being added that aren't the latest version.
-* Submissions preferably are one mod per PR
+* Submissions **preferably** are one mod per PR
   - Faster feedback and review
   - Issues with one mod won't hold up others from being approved and added
   - Simpler and smaller task for the reviewer
