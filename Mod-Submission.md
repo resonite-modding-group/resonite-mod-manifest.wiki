@@ -82,7 +82,7 @@ The id used should follow [reverse domain name notation](https://en.wikipedia.or
 
 Categories available are described on [[Categories|Categories]].
 
-The version set here must be the same as within the mod file for the your `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs). If the assembly data is set correctly, you should also be able to see the version on the file details window. (Right click > Properties > Details)
+The version set here must be the same as within your mod file for the `ResoniteMod.Version` like in [ResoniteMod.Version for ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) as well as your `AssemblyVersion` and `AssemblyFileVersion` commonly set within [AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs). If the assembly data is set correctly, you should also be able to see the version on the file details window. (Right click > Properties > Details)
 
 ![d24778740f](https://github.com/user-attachments/assets/20a75d09-7524-4a18-998c-3ba06d92588a)
 
