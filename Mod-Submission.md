@@ -132,6 +132,37 @@ If your mod targets a specific platform such as only working on a headless or on
 ...
 ```
 
+## Dependencies and Conflicts
+Starting with with `dependencies`, currently the following specifiers should be expected, should these be changed in the future, entries in the manifest will be updated.
+
+`1.2.3` - Matching exact version only <br>
+`^1.2.3` - Matching 'compatible' versions equal to or higher than specified but not the next major version, ie 2.0.0<br>
+`1.x.x` / `2.*.*` - 'x' and '*' characters can be used as a wild card to match any version in the segment<br>
+`*` - can be used when any/all versions would need to be matched<br>
+
+Most dependencies will either be in the form of `^1.2.3` or `1.2.*` and many conflicts will be `*`
+```json5
+...
+"versions": {
+    "1.0.0":{
+...
+        "dependencies": {
+            "com.example.ExampleMod": {
+                "version": "^1.2.3", // Any version 1.2.3 or newer, up to but excluding 2.0.0
+                "optional": true // (Optional) if this dependency is not required for functionality, default is false if unspecified.
+            }
+        },
+        "conflicts": {
+            "com.example.ExampleMod2": {
+                "version": "*" // All versions of 'ExampleMod2' are treated as conflicting with this mod version
+            }
+        },
+...
+    }
+}
+...
+```
+
 ## Create a Pull Request
 * Commit your changes and Push to your forked repo
 * On GitHub, go to your forked repository and click on "Contribute" and then "Open Pull Request"	
