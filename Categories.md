@@ -1,9 +1,9 @@
 # Mod Categories
 
-This is a list of categories that can be used when submitting a mod to the manifest. If you need a new category or think an existing category should be changed, please open a [GitHub issue](https://github.com/resonite-modding-group/resonite-mod-manifest/issues)
+This is a list of categories that can be used when submitting a mod to the manifest. Choose which fits your mod best, it may be changed later if a better suited category is available. if you need a new category or think an existing category should be changed, please open a [GitHub issue](https://github.com/resonite-modding-group/resonite-mod-manifest/issues)
 
 | Category             | Description |
-| -------------------- | --- |
+| -------------------- | ----------------------------------------------- |
 | Asset Importing      | Improving and extending asset importing |
 | Audio                | Enhancements and tweaks related to audio |
 | Bug Workaround       | Any fix that directly addresses a bug |
@@ -19,7 +19,7 @@ This is a list of categories that can be used when submitting a mod to the manif
 | Plugins              | Not mods. [Plugins](https://wiki.resonite.com/Plugins) require adding `-LoadAssembly` to work and will likely break multiplayer compatibility |
 | Protoflux            | Tweaks made to [ProtoFlux](https://wiki.resonite.com/ProtoFlux) |
 | Technical Tweaks     | Low-level functionality intended for 'power users' or changing how the platform is interfaced with |
-| Template             | Templates and Examples, does not provide functionality and might not even load as a mod but serve as a starting point for creating them |
+| Template             | Templates and Examples, does not provide functionality and might not even load as a mod but serves as a starting point for creating them |
 | Visual Tweaks        | Changing how the rendering and post processing looks or the visuals of generated content |
 | Wizards              | Guided user interface assisting in the setup or modification of a more complex system |
 
