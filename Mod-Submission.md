@@ -105,9 +105,17 @@ Get-FileHash C:\Path\To\Your\Mod.dll
 ## Tagging
 In addition to the details already filled out, tags can optionally be added to assist with searching for your mod. These should be alternative terms that describe part of the mod but don't already exist within the name or description.
 
-For example, if you have a mod that changes full body tracking in some manner but refer to it as 'FBT' in the name and description, adding tags can help users find it when searching with different terms.
+* Not already contained in the name or description
+* Lowercase
+* Separate words
+  * Using 'eye' and 'tracking' instead of 'eyetracking'
+* Spelling in 'American English' for consistency
+  * Using 'color' instead of 'colour'
+* Use singular terms over plural forms
+  * May be a few exceptions where the common term that someone would search for is plural such as 'stats'
 
-Do keep the count of tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2 to 5 should be sufficient although adding tags is not required.
+For example, if you have a mod that changes full body tracking in some manner but refer to it as 'FBT' in the name and description, adding the tags 'full', 'body', 'tracking' can help users find it without needing to know to try fbt
+
 ```json5
 {
 	"name": "ExampleFBTMod",
@@ -121,6 +129,8 @@ Do keep the count of tags sensible, your reviewer may request that you reduce th
     ],
 ...
 ```
+
+Do keep the count of tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2-5 should be sufficient although adding tags is not required.
 
 ## Platforms
 If your mod targets a specific platform such as only working on a headless or only being needed on wine/proton then add them within the "platforms" property. If the mod likely works on any platform this can be omitted, this can be adjusted later if it changes.
