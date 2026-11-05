@@ -16,6 +16,7 @@ These guidelines define what is expected when submitting new mods to the manifes
 
 ### Schema Correctness
 * Submissions **must** follow both the schemas defined in [author-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/author-schema.json) for author entries and [mod-schema.json](https://github.com/resonite-modding-group/resonite-mod-manifest/blob/main/schemas/mod-schema.json) for each mod entry.
+  - Most fields are gone over in the [Mod Submission](https://github.com/resonite-modding-group/resonite-mod-manifest/wiki/Mod-Submission#creating-mod-entries) page
   - Automated checks ensure valid json and that the schema is met.
 * Mod entries **must** have correct `sha256` hashes for each artifact.
 
@@ -26,10 +27,27 @@ These guidelines define what is expected when submitting new mods to the manifes
   - Using harmony isn't a requirement, if you don't use harmony, specifying a harmony id in the mod is not required.
 
 ### Versioning
-* Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) and **must** match the ResoniteMod.Version defined in the mod itself.
+* Mod `versions` **must** follow [Semantic Versioning](https://semver.org/) 3-digit format and **must** match the ResoniteMod.Version defined in the mod itself.
+  - TLDR: Given a version number MAJOR.MINOR.PATCH, increment the:
+    - MAJOR version when you make incompatible API changes
+    - MINOR version when you add functionality in a backward compatible manner
+    - PATCH version when you make backward compatible bug fixes
+
 * Additionally `[assembly: AssemblyVersion("1.0.0")]` and `[assembly: AssemblyFileVersion("1.0.0")]` **should** match the version defined in the mod exactly.
   - Some build configurations may generate 4-part versions despite being provided 3, similar to `[assembly: AssemblyVersion("1.1.1.0")]`. These are acceptable when equivalent to the 3-part version with 3-part versions preferred.
   - See [ExampleMod > AssemblyInfo.cs](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/Properties/AssemblyInfo.cs) for how AssemblyVersion's are commonly set as well as the main class of [ExampleMod](https://github.com/resonite-modding-group/ExampleMod/blob/main/ExampleMod/ExampleMod.cs#L11) for the ResoniteMod.Version. In this case both are set by a `VERSION_CONSTANT`.
+
+### Tags
+Tags are **optional** and may be added to assist with searching for your mod. These should be alternative terms that describe part of the mod but don't already exist within the name or description.
+
+* Not already contained in the name or description
+* Lowercase
+* Separate words
+  - Using 'eye' and 'tracking' instead of 'eyetracking'
+* Spelling in 'American English' for consistency
+  - Using 'color' instead of 'colour'
+* Use singular terms over plural forms
+  - May be a few exceptions where the common term that someone would search for is plural such as 'stats'
 
 ### Libraries
 * Mods **must not** repackage third-party libraries into their mod dll. Instead they **should** be added as an external dependency in the manifest or as an additional artifact in the mod entry.
