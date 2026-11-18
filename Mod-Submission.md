@@ -133,13 +133,16 @@ For example, if you have a mod that changes full body tracking in some manner bu
 Do keep the count of tags sensible, your reviewer may request that you reduce the count if there are many or unnecessary tags. Having 2-5 should be sufficient although adding tags is not required.
 
 ## Platforms
-If your mod targets a specific platform such as only working on a headless or only being needed on wine/proton then add them within the "platforms" property. If the mod likely works on any platform this can be omitted, this can be adjusted later if it changes.
+If your mod targets a specific platform such as only working on a headless or only being needed on wine/proton then add them within the "platforms" property. If the mod likely works on any platform this can be omitted, this can be adjusted later if it changes or discovered that a specific platform doesn't work.
+
 ```json5
 ...
 "platforms": [
     "headless"
 ],
 ...
+
+Available options are "android", "headless", "linux", "linux-native", "linux-wine", "windows", "other". 
 ```
 
 ## Dependencies and Conflicts
