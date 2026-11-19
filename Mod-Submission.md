@@ -141,9 +141,9 @@ If your mod targets a specific platform such as only working on a headless or on
     "headless"
 ],
 ...
+```
 
 Available options are "android", "headless", "linux", "linux-native", "linux-wine", "windows", "other". 
-```
 
 ## Dependencies and Conflicts
 Starting with with `dependencies`, currently the following specifiers should be expected, should these be changed in the future, entries in the manifest will be updated.
